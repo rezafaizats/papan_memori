@@ -316,7 +316,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &308194559
 RectTransform:
   m_ObjectHideFlags: 0
@@ -953,7 +953,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1788429960}
         m_TargetAssemblyTypeName: VideoPlayerManager, Assembly-CSharp
-        m_MethodName: NextVideo
+        m_MethodName: SwitchVideo
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1136,6 +1136,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   videoPlayer: {fileID: 278115942}
-  allClips:
-  - {fileID: 32900000, guid: cca4eeab14d15fc488034170be85de39, type: 3}
-  - {fileID: 32900000, guid: bc4031a8f0ba9bf4888e8cce9f8ce759, type: 3}
+  idleVideoClip: {fileID: 32900000, guid: cca4eeab14d15fc488034170be85de39, type: 3}
+  interactVideoClip: {fileID: 32900000, guid: bc4031a8f0ba9bf4888e8cce9f8ce759, type: 3}
+  interactButton: {fileID: 1094944291}
